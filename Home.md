@@ -2,6 +2,8 @@ Welcome to the DriveSafe wiki!
 
 Currently, the App is fully functional.
 
-We are still working on some minor bugs which include the beeper system.
+Intended for Teen drivers or those who are learning, this app is a great tool to stay safe on the road and encourage good driving habits.
 
-The disclaimer on the opening screen needs to be formatted better.
+Nothing is worth more than helping to save lives
+
+We hope you enjoy and use this app
